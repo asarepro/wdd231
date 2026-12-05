@@ -135,4 +135,3 @@ else {
 // Store current visit time
 localStorage.setItem('lastVisit', now);
 
-

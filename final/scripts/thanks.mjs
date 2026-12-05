@@ -10,7 +10,7 @@ export default function user_info() {
     let date = document.lastModified;
     head.innerHTML = `Welcome, ${get_user_info.get('first')}.`;
     text.innerHTML = `
-    First Name: ${get_user_info.get('first')} <br><br>
+    First Name: ${get_user_info.get('first')} | 
     Last Name: ${get_user_info.get('last')} <br><br>
     Country Name: ${get_user_info.get('country')} <br><br>
     Message: ${get_user_info.get('message')} <br><br>

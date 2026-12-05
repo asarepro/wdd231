@@ -1,6 +1,6 @@
 :root{
     --primary-color: #2C3E50;
-    --secondary-color: #E67E22;
+    --secondary-color: #E3FEF7;
     --body-font: "Roboto";
     --major: "Lato";
 }
@@ -372,7 +372,7 @@ footer{
 }
 
 .hero-con .hero-txt{
-    color: rgb(212, 70, 19);
+    color: var(--secondary-color);
 }
 
 .fashion-con {
@@ -484,7 +484,6 @@ footer{
 
     .contact-pic img{
         width: 100%;
-        display: line-block;
         height: 90%;
     }
 }
